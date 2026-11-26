@@ -11,7 +11,7 @@
 پس از انتشار مخزن، مسیر ماژول را از صفحه‌ی GitHub خود بردارید و در دستور زیر جایگزین کنید:
 
 ```bash
-go get github.com/alishirgol/splus
+go get github.com/alishirgol/splus@main
 ```
 
 در فایل Go نیز همان مسیر را import کنید:
