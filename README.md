@@ -11,13 +11,13 @@
 پس از انتشار مخزن، مسیر ماژول را از صفحه‌ی GitHub خود بردارید و در دستور زیر جایگزین کنید:
 
 ```bash
-go get https://github.com/alishirgol/splus
+go get github.com/alishirgol/splus
 ```
 
 در فایل Go نیز همان مسیر را import کنید:
 
 ```go
-import "https://github.com/alishirgol/splus"
+import "github.com/alishirgol/splus"
 ```
 
 نسخه‌ی Go مورد نیاز: **1.22 یا بالاتر**.
@@ -30,7 +30,7 @@ package main
 import (
 	"log"
 
-	"https://github.com/alishirgol/splus"
+	"github.com/alishirgol/splus"
 )
 
 func main() {
